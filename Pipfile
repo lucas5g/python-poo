@@ -8,6 +8,7 @@ watchfiles = "*"
 rich = "*"
 
 [dev-packages]
+watchfiles = "*"
 
 [requires]
 python_version = "3.14"
