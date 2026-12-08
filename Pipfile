@@ -6,6 +6,7 @@ name = "pypi"
 [packages]
 watchfiles = "*"
 rich = "*"
+pwinput = "*"
 
 [dev-packages]
 watchfiles = "*"
